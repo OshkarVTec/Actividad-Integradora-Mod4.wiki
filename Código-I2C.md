@@ -18,7 +18,7 @@ draw = ImageDraw.Draw(image)
 font = ImageFont.load_default()
 
 ```
-Las siguientes funciones dibujan los corazones de cada vida utilizando una matriz, en la cual cada elemento corresponde a un pixel. La forma en la que se crea la matriz es con un array que almacena un valor binario que corresponde a cada fila.
+Las función char dibuja los corazones de cada vida utilizando una matriz, en la cual cada elemento corresponde a un pixel. La forma en la que se crea la matriz es con un array que almacena un valor binario que corresponde a cada fila. La función displayOLED escribe el texto y alinea los corazones en su lugar.
 ```
 def char(xpos, ypos, pattern):
     for line in range(8):
