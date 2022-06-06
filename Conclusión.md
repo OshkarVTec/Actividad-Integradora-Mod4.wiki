@@ -1,0 +1,1 @@
+En este proyecto se integraron aprendizajes acerca de I2C, UART y GPIO para la Raspberry, además de pygame. Este proyecto es de gran utilidad para la resolución del reto, ya que sienta las bases del uso de los periféricos necesarios.
