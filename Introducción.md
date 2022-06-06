@@ -1,0 +1,1 @@
+Este reporte corresponde a un videojuego de Tron desarrollado en la Raspberry Pi 4. El juego implementa funciones de UART, GPIO e I2C. El código está desarrollado en Python. Este proyecto se realiza para la materia de diseño de sistemas en chip. 
